@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐱 Fishy Typing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen">
+      <div class="cat-title">
+        <span class="cat-emoji">🐱</span>
+        <h1>Fishy Typing</h1>
+        <p class="subtitle">Type the words on the fish snacks before time runs out!</p>
+      </div>
+      <div class="timer-select">
+        <button class="timer-btn active" data-time="30">30s</button>
+        <button class="timer-btn" data-time="60">60s</button>
+      </div>
+      <div class="timer-select">
+        <button class="dir-btn active" data-dir="ttb">↓ Top to Bottom</button>
+        <button class="dir-btn" data-dir="ltr">→ Left to Right</button>
+      </div>
+      <button id="start-btn" class="start-btn">Start Eating 🐟</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen hidden">
+      <div class="hud">
+        <div class="hud-item">⏱ <span id="timer">30</span>s</div>
+        <div class="hud-item">🐟 <span id="score">0</span></div>
+        <div class="hud-item">🔥 <span id="streak">0</span>x</div>
+      </div>
+      <div id="fish-lane">
+        <!-- fish snacks injected here -->
+      </div>
+      <div class="input-area">
+        <input id="word-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="type here..." />
+      </div>
+    </div>
+
+    <!-- End Screen -->
+    <div id="end-screen" class="screen hidden">
+      <div class="cat-emoji big">😸</div>
+      <h2>Nom nom nom!</h2>
+      <div class="results">
+        <div class="result-row">Fish eaten <span id="final-score">0</span></div>
+        <div class="result-row">Best streak <span id="final-streak">0</span>x</div>
+        <div class="result-row">WPM <span id="final-wpm">0</span></div>
+      </div>
+      <button id="restart-btn" class="start-btn">Play Again 🐟</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
